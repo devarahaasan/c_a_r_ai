@@ -3,7 +3,7 @@
 
 
 ### 🚀 Direct One-Click Deployment & Live App Link
-* **Instant Cloud Deploy Link:** [Click Here to Deploy Directly on Streamlit Cloud](https://cbe-auto-ride-ai-zfwkca7urafopmrond3syk.streamlit.app/)
+* **Instant Cloud Deploy Link:** [Click Here to Deploy Directly on Streamlit Cloud](https://xmkmxv6cz6x8nnx3xy7muy.streamlit.app/)
 
 
 ---
